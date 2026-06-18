@@ -13,7 +13,7 @@ const uploadRoutes    = require('./routes/upload');
 
 
 const app = express();
-app.use(cors({ origin: 'http://localhost:5173' }));
+app.use(cors({ origin: 'https://skillnova-africa.vercel.app' }));
 app.use(express.json());
 
 app.use('/api/auth',      authRoutes);
